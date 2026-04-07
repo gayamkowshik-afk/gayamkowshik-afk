@@ -34,4 +34,4 @@ Data Communication Intern @ BSNL *(Jun–Jul 2025)* — telecom network architec
 
 ---
 
-📫 gayamkowshik@gmail.com · [LinkedIn](#) · [NIT Raipur, 2027]
+📫 gayamkowshik@gmail.com · 🔗 [LinkedIn](https://www.linkedin.com/in/sai-kowshik-reddy-gayam-a5826a28a/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3B8IHtCbIQScu%2B02sUfGV%2F4w%3D%3D) · 🎓 [NIT Raipur, 2027]
