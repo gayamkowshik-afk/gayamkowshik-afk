@@ -42,7 +42,7 @@ Data Analyst at heart — I clean messy datasets, build BI dashboards that peopl
 ---
 
 ### 🌐 Links
-🎨 **Portfolio:** [gayamkowshik-afk.github.io/Portfolio](https://saikowshik.vercel.app)
+🎨 **Portfolio:** [gayamkowshik-afk.github.io/Portfolio](https://saikowshik.vercel.app/)
 📫 **Email:** gayamkowshik@gmail.com
 🔗 **LinkedIn:** [sai-kowshik-reddy](https://www.linkedin.com/in/sai-kowshik-reddy/)
 🎓 NIT Raipur, 2027
