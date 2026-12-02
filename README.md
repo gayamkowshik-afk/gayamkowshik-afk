@@ -1,48 +1,112 @@
-# Hi, I'm Kowshik Gayam 👋 Data Analyst | ML-Curious
+<h1 align="center">Hi, I'm Kowshik Gayam 👋</h1>
+<h3 align="center">Data Analyst &nbsp;|&nbsp; ML-Curious &nbsp;|&nbsp; Developer</h3>
 
-ECE undergrad at NIT Raipur turning raw data into dashboards, models, and decisions — end to end.
+<p align="center">
+  Electronics &amp; Communication undergraduate at <b>NIT Raipur</b> (Class of 2027).<br>
+  I turn messy data into dashboards and models, and I build the apps around them.
+</p>
 
----
-
-### 📊 What I Do
-Data Analyst at heart — I clean messy datasets, build BI dashboards that people actually use, and back it up with ML when a business question needs prediction, not just description.
-
----
-
-### 📈 Dashboards & Analytics
-- **Power BI / Tableau / Excel Suite** — 20+ dashboards built across business use cases; DAX measures, interactive filters, KPI tracking
-- **SQL Analysis** — window functions, CTEs, subqueries for fraud & transaction analysis on 100K+ row datasets
-- **Excel** — pivot tables, VLOOKUP/XLOOKUP, dashboarding for non-technical stakeholders
-
-### 🤖 ML Projects
-- **UPI Fraud Detection** — classified 100K+ transactions with Logistic Regression, Random Forest & SVM; cut false negatives 28% via SMOTE; JSON-structured output for API integration
-- **Heart Disease Prediction** *(AD Info, Data Scientist Intern)* — end-to-end clinical ML pipeline; preprocessing, feature engineering, model selection; validated on accuracy, precision, recall, F1
-- **Breast Cancer Prediction** — Logistic Regression + SVM, tuned hyperparameters, beat baseline by 12pp
-- **Gesture-to-Text Assistive System** — real-time MediaPipe + OpenCV, sub-100ms inference
+<p align="center">
+  <a href="https://gayamkowshik-afk.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Kowshik%20The%20Series-E5142A?style=for-the-badge&logo=netflix&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/sai-kowshik-reddy/"><img src="https://img.shields.io/badge/LinkedIn-sai--kowshik--reddy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:gayamkowshik@gmail.com"><img src="https://img.shields.io/badge/Email-gayamkowshik%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
 ---
 
-### 🛠️ Stack
-`Python` (pandas · numpy · scikit-learn) · `SQL` (MySQL · PostgreSQL) · `Power BI` · `Tableau` · `Excel` · `JSON` · `Regex` · `Linux`
+## 🔭 What I do
+
+- **Analyse:** 11 dashboards in Power BI, Tableau and Excel, and SQL analysis on 100K+ row datasets.
+- **Model:** ML pipelines in Python, from feature engineering and class imbalance to evaluation.
+- **Build:** APIs, web apps and tests with FastAPI, PostgreSQL, React and Docker.
+- **Currently:** B.Tech at NIT Raipur. Completed the AI &amp; ML certificate program from IIT Patna (Masai) in Aug 2026.
+- **Based in:** Hyderabad, India.
 
 ---
 
-### 💼 Experience
-- **Data Scientist Intern @ AD Info** *(Jun–Jul 2026)* — heart disease prediction, clinical ML pipeline
-- **ML Intern @ Internpe** *(Aug–Sep 2025)* — end-to-end pipelines, model evaluation, feature engineering
-- **Data Communication Intern @ BSNL** *(Jun–Jul 2025)* — telecom network architecture, TCP/IP documentation
+## 🚀 Featured projects
+
+| Project | What it does | Stack | Links |
+|---|---|---|---|
+| **UPI Fraud Detection** | Flags fraudulent UPI transactions in 100,000 synthetic records (3.5% fraud). SMOTE handles the imbalance, and Random Forest reached **F1 0.89** and **ROC-AUC 0.987** on the holdout. | Python, scikit-learn, SMOTE, SQL | [Repo](https://github.com/gayamkowshik-afk/upi-fraud-detection) |
+| **Stockroom** | Inventory system with a REST API and web UI: append-only audit ledger, row locking so stock never goes below zero, viewer, staff and admin roles. 90 tests at 95% coverage. | FastAPI, PostgreSQL, Docker, pytest | [Repo](https://github.com/gayamkowshik-afk/Stockroom) · [Live demo](https://inventory-management-system-1-57vc.onrender.com) |
+| **Job Application Tracker** | Kanban board for job hunting with drag and drop, follow-up reminders, a stats dashboard and AI helpers (bring your own Gemini or Groq key). Data stays in your browser. | React, Vite, dnd-kit, Recharts, GitHub Actions | [Live app](https://gayamkowshik-afk.github.io/Job-Tracker/) · [Repo](https://github.com/gayamkowshik-afk/Job-Tracker) |
+| **FamilyFinance Pro** | Cleans messy bank statements, categorizes spending with a rules plus ML hybrid, flags unusual spends and forecasts prices. | Python, FastAPI, PostgreSQL, Docker, pytest | [Repo](https://github.com/gayamkowshik-afk/Family-Budget-Planning-Analysis) |
+| **AI Data Analyst Agent** | Streamlit app that walks a dataset through the analyst workflow (load, profile, clean, KPIs, charts, report). Every step waits for approval and is saved to an audit log. | Python, Streamlit, pandas, Plotly | [Repo](https://github.com/gayamkowshik-afk/AI-Data-Analysi-Agent) |
+| **Claims Query Tracker** | Support-desk tracker for insurance claims with SLA checks and an agent scorecard, built on live Excel formulas. Simulated 450-case dataset: 84.6% SLA compliance. | Excel, Python, pandas | [Repo](https://github.com/gayamkowshik-afk/Claims-query-tracker) |
+| **Zepto Analysis** | Three-module assessment: a scrape-clean-load SQL pipeline, a Titanic EDA with tuned classifiers, and a LangGraph RAG support assistant on FastAPI. | SQLite, pandas, LangGraph, FastAPI | [Repo](https://github.com/gayamkowshik-afk/Zepto-Analysis) |
 
 ---
 
-### 🎓 Currently
-- IIT Patna AI/ML Program (Neural Networks · Deep Learning · CNNs)
-- 20+ Power BI/Tableau/Excel dashboards shipped · Top 7% Nationally, Algouniversity
-- Open to **Data Analyst / Data Science internships**
+## 📊 Dashboards
+
+**11 dashboards** on e-commerce sales, Meta ad performance, Swiggy orders (197K rows) and pizza sales, tracking revenue, margin, AOV, CTR and conversion with YoY and MoM change.
+
+[![Power BI](https://img.shields.io/badge/Power%20BI-3%20dashboards-F2C811?style=flat-square&logo=powerbi&logoColor=black)](https://github.com/gayamkowshik-afk/PowerBI-Dashboards)
+[![Tableau](https://img.shields.io/badge/Tableau-4%20dashboards-E97627?style=flat-square&logo=tableau&logoColor=white)](https://github.com/gayamkowshik-afk/Tableau-Dashboards)
+[![Excel](https://img.shields.io/badge/Excel-4%20dashboards-217346?style=flat-square&logo=microsoftexcel&logoColor=white)](https://github.com/gayamkowshik-afk/Excel-Dashboards)
 
 ---
 
-### 🌐 Links
-🎨 **Portfolio:** [gayamkowshik-afk.github.io/Portfolio](https://saikowshik.vercel.app/)
-📫 **Email:** gayamkowshik@gmail.com
-🔗 **LinkedIn:** [sai-kowshik-reddy](https://www.linkedin.com/in/sai-kowshik-reddy/)
-🎓 NIT Raipur, 2027
+## 🤖 ML and AI
+
+- **[Breast Cancer Prediction](https://github.com/gayamkowshik-afk/breast-cancer-prediction):** Logistic Regression and SVM against a baseline, in a Jupyter notebook.
+- **Gesture-to-Text:** hand gestures to text for assistive use, with MediaPipe landmarks and OpenCV, inference under 100 ms.
+- **AI &amp; ML internship, AD Infocom Systems (Jun to Jul 2026):** built a Heart Disease Prediction pipeline end to end.
+
+---
+
+## 🛠️ Tech stack
+
+**Data and BI**
+
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+**Python and ML**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+
+**Web, testing and DevOps**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+## 🏅 Credentials
+
+- **AI &amp; ML Certificate Program**, Vishlesan i-HUB IIT Patna (Masai): three modules and a capstone, Jan to Aug 2026.
+- **AlgoUniversity Tech Fellowship 2024:** top 4,000 of 20,000+ applicants (Stage 1).
+- **Deloitte Data Analytics Job Simulation** (Forage), Dec 2025.
+- **Power BI Workshop**, OfficeMaster, Aug 2025.
+- **Internships:** AI &amp; ML at AD Infocom Systems (2026) and Data Communication at BSNL (2025).
+
+---
+
+## 🗣️ Languages
+
+Telugu · Hindi · English · Japanese (N5 to N4 level)
+
+---
+
+## 📫 Let's talk
+
+I'm looking for **Data Analyst** and **Data Science** roles. If you have a dataset that needs a story, or a small app that needs building, write to me.
+
+📧 [gayamkowshik@gmail.com](mailto:gayamkowshik@gmail.com) &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/sai-kowshik-reddy/) &nbsp;·&nbsp; 🌐 [Portfolio](https://gayamkowshik-afk.github.io/portfolio/)
